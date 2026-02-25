@@ -1,0 +1,259 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Raleway", sans-serif;
+    border-style: none;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+header{
+    padding-top: 40px;
+}
+.cantayner{
+    max-width: 1296px;
+    margin: 0 auto;
+    
+}
+.h2{
+    padding: 0 350px 0 0;
+    font-size: 33px;
+}
+ul{
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+li{
+    font-weight: 600;
+    font-size: 18px;
+}
+li:hover{
+    color: #FF6838;
+    transition: 0.4s;
+}
+.oranj{
+    color: #FF6838;
+}
+.button{
+    padding: 14px 27px;
+    background-color: #FF6838;
+    color: #FFFFFFFF;
+    border: 1px solid #FF6838;
+    border-radius: 5px;
+}
+.button:hover{
+    color: #FF6838;
+    background-color: #FFFFFFFF;
+    transition: 0.6s;
+}
+.div-1{
+     display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: start;
+    width: 545px;
+}
+.section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 91px;
+}
+.list-h1{
+    
+    font-weight: 700;
+    font-size: 48px;
+}
+ .list-p{
+    
+    font-weight: 400;
+    font-size: 18px;
+    color:  #363853;
+ }
+ .link-btn{
+    padding: 12px 21px;
+    border-radius: 5px;
+    background-color: #FF6838;
+    color: #FFFFFF;
+    margin-top: 30px;
+    border: 1px solid #FF6838;
+ }
+.link-btn:hover{
+    color: #FF6838;
+    background-color: #FFFFFF;
+    transition: 0.4s;
+}
+.oranj-1{
+    color: #FF6838;
+}
+.inter{
+    display:flex;
+    gap: 20px;
+    align-items: center;
+}
+.inter p{
+    margin-top: 25px;
+    text-decoration: underline;
+    font-weight: 400;
+    font-size: 20px;
+}
+.section-3-title{
+    
+    font-weight: 500;
+    font-size: 32px;
+    
+     text-align: center;
+
+    text-align: center;
+
+    margin-bottom: 41px;
+}
+
+.card-inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 18px;
+    padding: 24px 20px 4px 24px;
+    margin: 0 0 40px ;
+}
+.card-title{
+    
+    
+    font-weight: 700;
+    font-size: 48px;
+    margin-bottom: 90px;
+    color: #000;
+    
+}
+.card-text{
+    
+    font-weight: 400;
+    font-size: 18px;
+    color:  #363853;
+    width: 390px;
+    line-height: 30px;
+}
+.card-btn{
+    color: #FFFFFF;
+    border: none;
+    background-color: #FF6838;
+    border-radius: 30px 30px 1px 30px;
+    padding: 17px 44px;
+}
+.card-btn:hover{
+    background-color: #FFFFFF;
+    color: #FF6838;
+    transition: 0.4s;
+}
+.h1-text{
+    text-align: center;
+    padding-bottom: 50px;
+}
+.end-btn{
+    background-color: #FF6838;
+    border-radius: 20px 20px  0 20px ;
+    padding: 5px 28px;
+    color: #FFFFFF;
+    font-weight: 800;
+}
+.box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.box-inner{
+    background-color: #FFFFFF;
+    width: 300px;
+}
+.between{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.text-p{
+    display: flex;
+    align-items: center;
+    line-height: 30px;
+    padding: 0 20px 0 0;
+}
+.text-h2{
+    padding-top: 20px;
+}
+.div-2{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: start;
+    width: 610px;
+}
+.btn{
+    margin-top: 25px;
+    width: 135px;
+    background-color: #00000000;
+    color: #FFFFFF;
+}
+.inter-1{
+    display:flex;
+    gap: 20px;
+    align-items: center;
+    width: 300px;
+}
+.inter-1 p{
+    margin-top: 25px;
+    color: #FFFFFF;
+    background-color: #000;
+    padding: 12px 21px;
+    border-radius: 5px;
+    border: none;
+}
+.link-btn-1{
+    padding: 12px 21px;
+    border-radius: 5px;
+    background-color: #000;
+    color: #FFFFFF;
+    margin-top: 30px;
+    border: none;
+ }
+footer{
+     background-color: #FF6838;
+}
+.withe-h1{
+    color: #FFFFFF;
+    text-align: center;
+    padding-bottom: 70px;
+}
+.finish{
+    border-radius: 70px;
+    background-color: #FFFFFF;
+}
+.btn-link{
+    background-color: #FF6838;
+    color: #FFFFFF;
+    border-radius: 70px;
+    padding: 14px 33px;
+    margin: 0 10px 0 0;
+}
+input{
+    padding: 24px 80px;
+   background-color: #FFFFFF;
+   border-radius: 70px;
+}
+input text{
+    color: #363853;
+    font-size: 18px;
+    font-weight: 400;
+}
+.email{
+    height: 60px;
+    width: 1690px;
+    display: flex;
+    justify-content: center;
+}
